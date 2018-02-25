@@ -1,4 +1,4 @@
-스프링 부트를 활용해 Jframe을 실행하는 프로젝트입니다.
+스프링 부트를 활용해 AWT의 Frame을 실행하여 Hello World를 출력하는 프로젝트입니다.
 
 ## 1. hello World
 
@@ -30,9 +30,10 @@ import org.springframework.stereotype.Component;
 
 @SpringBootApplication
 public class Application {
+
 	public static void main(String[] args) {
-                new SpringApplicationBuilder(Application.class)
-                        .headless(false).web(WebApplicationType.NONE).run(args);
+        SpringApplicationBuilder builder = new SpringApplicationBuilder(Application.class);
+        builder.headless(false).web(WebApplicationType.NONE).run(args);
 	}
 }
 
