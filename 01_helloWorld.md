@@ -1,6 +1,6 @@
 스프링 부트를 활용해 Jframe을 실행하는 프로젝트입니다.
 
-## 1. Hello World
+## 1. hello World
 
 #### 1) 프로젝트 생성
 
